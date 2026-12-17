@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+*.xcodeproj
+.DS_Store
+
+# 署名の設定（プロファイルの場所）と組み立てた .app
+scripts/signing.local
+dist/
+
+# 作業のメモ（個人の作業の事情を含むので公開しない）
+tasks/

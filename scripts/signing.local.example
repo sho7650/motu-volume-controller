@@ -1,0 +1,7 @@
+# scripts/signing.local の例。コピーして自分の値に書き換える（signing.local はリポジトリに入れない）。
+# App ID（<チーム ID>.<バンドル ID>）と Developer ID のプロビジョニングプロファイルを Apple Developer で作っておく。
+MOTU_TEAM_ID="ABCDE12345"
+MOTU_BUNDLE_ID="com.example.motu-volume"
+MOTU_PROVISIONING_PROFILE="/path/to/MOTU_Volume_Developer_ID.provisionprofile"
+# 省略すると "Developer ID Application" に一致する証明書を使う。複数あるときは名前かハッシュで指定する。
+# MOTU_SIGN_IDENTITY="Developer ID Application: Your Name (ABCDE12345)"
